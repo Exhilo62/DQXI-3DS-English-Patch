@@ -12,6 +12,10 @@ DQXI 3DS English patch - changelog
        will be switched off until the project is nearly complete. Code changes can only ever be in the full .cia / .3ds, never in a folder.
     A patched game plus a Luma folder, or several patched versions installed over each other, can crash in battle.
 
+0.1.48
+  * CRASH FIX (real 3DS): 0.1.47 crashed after the prison break, when Erik and the hero land in the water under Heliodor Castle and walk on (the game loads the map of that dungeon area). A map picture of that area, and of the 2D Heliodorian Foothills map, was damaged when the 0.1.47 map labels were made longer; emulators ignore the damaged picture, a real 3DS crashes. Both pictures are repaired, the tool that damaged them is fixed, and every picture, layout and animation of the game was checked (no other damage). Thanks to the player who reported it on YouTube.
+  * HD texture pack v0.1.2 (optional, Azahar): the grass looked flat and washed out with the pack; 568 grass and foliage textures are back to the game's own pictures (DQXI_HD_Textures_update_v0.1.2.zip, includes update v0.1.1).
+
 0.1.47
   * Fixed (map labels): the label "Heliodorian Foothills" wrapped as "Heliodorian Footh / ills" on the Manglegrove map; the Heliodor hill map ("Heliodorian Foo") and the exits on the Heliodor castle maps ("To Heliodorian Fo") were cut off since 0.1.37. All show the full name now, in a smaller font (2D and 3D). A few more map labels that were close to their box (Arborian Highlands, Ruins of Nhou Wat, Da and Son's House, and Temple of Tranquility in 2D) use a slightly smaller font too.
   * Fixed (found by a full scan): the enemy attack "Blasto" is called Banish like the spell everywhere else; the shrine labels on the Hotto Steppe maps read "Wasteland Shrine" / "Departure Shrine" and now say Door of Departure like the text; five 2D labels that were a hair too wide (Other, No Armor, Platinum Cup, Challenge) use a slightly smaller font.
