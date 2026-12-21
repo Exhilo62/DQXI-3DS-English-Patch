@@ -12,6 +12,10 @@ DQXI 3DS English patch - changelog
        will be switched off until the project is nearly complete. Code changes can only ever be in the full .cia / .3ds, never in a folder.
     A patched game plus a Luma folder, or several patched versions installed over each other, can crash in battle.
 
+0.1.49
+  * Shop crash fixed (GitHub issue #21): buying or selling crashed on some emulators (Citra MMJ for Android) after "Who will carry it?". Traced to one picture, the redrawn English restriction plates of the Draconian Quest mode (No flee / Can't buy / No Armor / Shy); the original picture is back, so those four plates are Japanese again for now. The reason it matters is not known.
+  * Japanese pictures translated: the 17 tutorial / help pictures (menus, equipment, item and skill help, forge, poker, slots, horse race, StreetPass, Tockle), the second JACKPOT banner (slot machine and roulette) and the five opening credit cards (Game Design & Scenario, Character Design, Music, Director, Producers) are English now. They were pictures with Japanese letters inside, which no text scan can see; every picture of the game was looked at to find them. Lettering is our own; the developers' leftover placeholder stamps on some tutorial pictures are gone too.
+
 0.1.48
   * CRASH FIX (real 3DS): 0.1.47 crashed after the prison break, when Erik and the hero land in the water under Heliodor Castle and walk on (the game loads the map of that dungeon area). A map picture of that area, and of the 2D Heliodorian Foothills map, was damaged when the 0.1.47 map labels were made longer; emulators ignore the damaged picture, a real 3DS crashes. Both pictures are repaired, the tool that damaged them is fixed, and every picture, layout and animation of the game was checked (no other damage). Thanks to the player who reported it on YouTube.
   * HD texture pack v0.1.2 (optional, Azahar): the grass looked flat and washed out with the pack; 568 grass and foliage textures are back to the game's own pictures (DQXI_HD_Textures_update_v0.1.2.zip, includes update v0.1.1).
