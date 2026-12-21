@@ -32,7 +32,7 @@ Get **`DQXI_3DS_English_Patch_vX.Y.Z.zip`** from the [Releases](../../releases) 
 **`DQXIEnglishPatcher.exe`**.
 
 ### Android (phone / handheld, no PC)
-Download **`DQXI_English_Patcher_Android_v0.1.49.apk`** from the [Releases](../../releases) page and open it on the device (allow "install unknown apps" when Android asks; it is not from the Play Store, so Play Protect may warn). Choose your decrypted Japanese `.3ds` or `.cia`, choose the output (`.3ds` for emulators such as Azahar, `.cia` for a 3DS) and press **Patch**; it runs in the background and shows a progress notification. About 6 minutes on a Retroid Pocket Duo Lite, arm64 devices only. The source is in [`android_patcher`](android_patcher). Prefer a terminal? `README_ANDROID.txt` in the Linux zip explains the Termux route.
+Download **`DQXI_English_Patcher_Android_v0.1.50.apk`** from the [Releases](../../releases) page and open it on the device (allow "install unknown apps" when Android asks; it is not from the Play Store, so Play Protect may warn). Choose your decrypted Japanese `.3ds` or `.cia`, choose the output (`.3ds` for emulators such as Azahar, `.cia` for a 3DS) and press **Patch**; it runs in the background and shows a progress notification. About 6 minutes on a Retroid Pocket Duo Lite, arm64 devices only. The source is in [`android_patcher`](android_patcher). Prefer a terminal? `README_ANDROID.txt` in the Linux zip explains the Termux route.
 
 ## How to use
 
@@ -101,10 +101,10 @@ encrypted.
 - Developed in the Azahar emulator. **Tested on:** a real New Nintendo 3DS (Luma3DS, patched `.cia`) and a
   Retroid Pocket Duo Lite running Citra MMJ (patched `.3ds`).
 
-## Help us test (v0.1.49)
+## Help us test (v0.1.50)
 These changes pass our automatic text checks but not everything has been seen in the game. If you get there, please post a
 screenshot (or just "OK") with your model or emulator and 2D/3D mode:
-- [ ] **Shops (new in 0.1.49):** buy and sell a few things (for example the general store in Hero's Hometown) and choose who carries the item; no crash at "Who will carry it?".
+- [ ] **Shops (new in 0.1.50):** buy and sell a few things (for example the general store in Hero's Hometown), choose who carries the item and press Down to "Bag"; no crash, and nothing cut off in the item lists. Also open the main menu and a battle menu and check that no word is cut off.
 - [ ] **Translated pictures (new in 0.1.49):** the five opening credit cards, the tutorial / help pictures (English words fit and can be read; poker, slots, horse race and Tockle ones are the hardest to reach) and the JACKPOT!! banner on the slot machine and roulette are English and not cut off.
 - [ ] **Map labels (new in 0.1.47):** the name Heliodorian Foothills is complete on the Manglegrove, Heliodor hill and Heliodor castle maps, and the long labels (Arborian Highlands, Ruins of Nhou Wat, Da and Son's House) stay inside their boxes (2D and 3D).
 - [ ] **Magic list, Skills page and battle lists (new in 0.1.46):** the main-menu Magic list, the Stats > Skills page and the battle Skills / Spells lists stay inside their boxes (2D and 3D), and the bottom-screen label of a selected skill is readable.

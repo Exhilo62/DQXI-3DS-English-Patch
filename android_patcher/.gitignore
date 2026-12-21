@@ -1,0 +1,16 @@
+.gradle/
+build/
+app/build/
+local.properties
+build_log.txt
+# copied from ..\release by build_apk.bat
+app/src/main/assets/
+app/src/main/python/cia_patcher.py
+app/src/main/python/dqxi_blz.py
+app/src/main/python/dqxi_en_patcher.py
+app/src/main/python/__pycache__/
+
+# signing: NEVER publish these (back them up somewhere safe; without the keystore the app cannot be updated)
+*.keystore
+keystore.properties
+*.apk
