@@ -12,6 +12,11 @@ DQXI 3DS English patch - changelog
        will be switched off until the project is nearly complete. Code changes can only ever be in the full .cia / .3ds, never in a folder.
     A patched game plus a Luma folder, or several patched versions installed over each other, can crash in battle.
 
+0.1.51
+  * The four Draconian Quest restriction plates (No flee / Can't buy / No Armor / Shy) are English again. They were put back to Japanese in 0.1.49 because of the shop crash; the crash turned out to have a different cause (fixed in 0.1.50), so the English plates are safe to use.
+  * 2D mode: the Link menu in battle (the "Needs Pep: ..." bar and the description box) no longer has squashed, overlapping letters (found from a photo on a real New 3DS; the Japanese letter spacing was still applied to our English text).
+  * Notes: party names that look cut off or overlapped ("Sylvand", "Veronic", a stray symbol after the name in Misc / Stats / the party list) come from an old save (started with 0.1.17 - 0.1.20); use "Repair old save..." in the patcher. Patching again cannot change names that are already stored inside a save.
+
 0.1.50
   * Shop crash fixed for real (GitHub issues #21 and #22): buying or selling crashed on some emulators (Citra MMJ for Android) after "Who will carry it?" as soon as the cursor moved down to "Bag". The cause was found this time: some of our menu windows (the shop windows and the other common menu windows) had text boxes that were larger than the game expects. Their sizes are back to the original values; the English words, window sizes and fonts are unchanged. 0.1.49 blamed the Draconian Quest restriction plates; that was wrong, they were not the cause. The four plates (No flee / Can't buy / No Armor / Shy) are still Japanese for now.
 
